@@ -1,0 +1,52 @@
+2026-01-16 02:54:13.492862 : 
+                              Iniciando análisis estadístico...
+2026-01-16 02:54:13.504966 : None
+2026-01-16 02:54:13.504980 : None
+2026-01-16 02:54:13.504985 : 
+                              Guardando reporte JSON...
+2026-01-16 02:54:13.505480 : Reporte guardado: src/report/analisi_estadistic.json
+2026-01-16 02:54:13.509282 : 
+                              Selecciona dataset
+                             
+2026-01-16 02:54:13.509296 : 0. Salir
+2026-01-16 02:54:13.509301 : 1. Rendimiento Estudiantil (rendiment_estudiants.xlsx)
+2026-01-16 02:54:13.509305 : 2. Tasa de Abandono (taxa_abandonament.xlsx)
+2026-01-16 02:54:13.524308 : 
+                              dataset de rendimiento agrupado: 1 registros
+2026-01-16 02:54:13.535130 :   Curs Acadèmic Tipus universitat Sigles Tipus Estudi    Branca   Sexe Integrat S/N  Taxa rendiment
+                             0         21-22           Pública     UB         Grau  Ciències  Dones            S            85.0
+2026-01-16 02:54:13.539646 : 
+                              dataset de abandono agrupado: 1 registros
+2026-01-16 02:54:13.549642 :   Curs Acadèmic Tipus universitat Sigles Tipus Estudi    Branca   Sexe Integrat S/N  Taxa abandonament
+                             0         21-22           Pública     UB         Grau  Ciències  Dones            S               15.0
+2026-01-16 02:54:13.558830 : 
+                              dataset de rendimiento agrupado: 1 registros
+2026-01-16 02:54:13.571564 :   Curs Acadèmic Tipus universitat Sigles Tipus Estudi    Branca   Sexe Integrat S/N  Taxa rendiment
+                             0         21-22           Pública     UB         Grau  Ciències  Dones            S            85.0
+2026-01-16 02:54:13.575157 : 
+                              dataset de abandono agrupado: 1 registros
+2026-01-16 02:54:13.585500 :   Curs Acadèmic Tipus universitat Sigles Tipus Estudi    Branca   Sexe Integrat S/N  Taxa abandonament
+                             0         21-22           Pública     UB         Grau  Ciències  Dones            S               15.0
+2026-01-16 02:54:13.585545 : 
+                              Columnas comunes para la fusión: {'Tipus Estudi', 'Curs Acadèmic', 'Sexe', 'Tipus universitat', 'Sigles', 'Integrat S/N', 'Branca'}
+2026-01-16 02:54:13.589305 : el dataset fusionado tiene 1 registros y 9 columnas
+2026-01-16 02:54:13.592332 : 
+                              Se ha iniciado la limpieza de datos...
+2026-01-16 02:54:13.592360 : 
+                              Renombrando columnas...
+2026-01-16 02:54:13.592859 : 
+                              Limpiando porcentajes...
+2026-01-16 02:54:13.592973 : Limpiada columna: Taxa abandonament
+2026-01-16 02:54:13.592980 : 
+                              Eliminando columnas innecesarias...
+2026-01-16 02:54:13.600046 : 
+                              dataset de rendimiento agrupado: 1 registros
+2026-01-16 02:54:13.607650 :   Curs Acadèmic Tipus universitat Sigles Tipus Estudi    Branca   Sexe Integrat S/N  Taxa rendiment
+                             0         21-22           Pública     UB         Grau  Ciències  Dones            S            85.0
+2026-01-16 02:54:13.660611 : 
+                              dataset de abandono agrupado: 1 registros
+2026-01-16 02:54:13.669443 :   Curs Acadèmic Tipus universitat Sigles Tipus Estudi    Branca   Sexe Integrat S/N  Taxa abandonament
+                             0         21-22           Pública     UB         Grau  Ciències  Dones            S               15.0
+2026-01-16 02:54:13.669486 : 
+                              Columnas comunes para la fusión: {'Tipus Estudi', 'Curs Acadèmic', 'Sexe', 'Tipus universitat', 'Sigles', 'Integrat S/N', 'Branca'}
+2026-01-16 02:54:13.671556 : el dataset fusionado tiene 1 registros y 9 columnas
